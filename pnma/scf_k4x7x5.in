@@ -1,0 +1,39 @@
+&control
+    calculation = 'scf'
+    restart_mode='from_scratch',
+    prefix='SnTe_Pnma',
+    tstress = .true.
+    tprnfor = .true.
+    pseudo_dir = '/home/collinskariuki/SnTe/pnma/pseudopotentials',
+    outdir='./'
+ /
+ &system
+    ibrav = 0,
+    nat = 8,
+    ntyp = 2,
+    ecutwfc = 90.0,
+ /
+ &electrons
+    diagonalization='david'
+    mixing_mode = 'plain'
+    mixing_beta = 0.7
+    conv_thr =  1.0d-12
+ /
+ATOMIC_SPECIES
+ Sn  118.710  Sn.upf
+ Te  127.60   Te.upf
+CELL_PARAMETERS angstrom
+  7.86090000000000    0.00000000000000    0.00000000000000
+  0.00000000000000    4.22650000000000    0.00000000000000
+  0.00000000000000    0.00000000000000    6.08080000000000
+ATOMIC_POSITIONS crystal
+ Sn 0.60250000000000    0.25000000000000    0.88490000000000
+ Sn 0.89750000000000    0.75000000000000    0.38490000000000
+ Sn 0.39750000000000    0.75000000000000    0.11510000000000
+ Sn 0.10250000000000    0.25000000000000    0.61510000000000
+ Te 0.84460000000000    0.75000000000000    0.88890000000000
+ Te 0.65540000000000    0.25000000000000    0.38890000000000
+ Te 0.15540000000000    0.25000000000000    0.11110000000000
+ Te 0.34460000000000    0.75000000000000    0.61110000000000
+K_POINTS automatic
+ 4 7 5 1 1 1
